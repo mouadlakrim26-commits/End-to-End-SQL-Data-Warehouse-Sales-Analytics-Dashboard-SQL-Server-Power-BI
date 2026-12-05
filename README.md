@@ -41,6 +41,9 @@ La couche Gold repose sur trois vues principales :
 
 Cette modélisation facilite l'exploitation des données et les analyses multidimensionnelles.
 
+<img width="1365" height="720" alt="image" src="https://github.com/user-attachments/assets/d86d7390-e5e3-4b20-8e15-fba1229a203b" />
+
+
 ## Tableau de bord Power BI
 
 Un tableau de bord interactif a été développé avec Power BI afin de visualiser et d'analyser les performances commerciales.
