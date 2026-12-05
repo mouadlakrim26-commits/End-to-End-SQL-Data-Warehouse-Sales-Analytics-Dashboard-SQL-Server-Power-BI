@@ -1,2 +1,112 @@
-# End-to-End-SQL-Data-Warehouse-Sales-Analytics-Dashboard-SQL-Server-Power-BI
-End-to-end Data Warehouse project integrating CRM and ERP data using SQL Server. Implemented ETL pipelines with Bronze, Silver, and Gold layers, designed a Star Schema, performed data quality checks, and developed an interactive Power BI dashboard for sales analytics.
+# Entrepôt de Données SQL & Tableau de Bord Analytique des Ventes
+
+## Présentation du projet
+
+Ce projet consiste à concevoir un entrepôt de données (Data Warehouse) avec Microsoft SQL Server et à développer un tableau de bord interactif avec Power BI.
+
+L'objectif est d'intégrer des données provenant de systèmes CRM et ERP, de les nettoyer, de les transformer et de les structurer afin de faciliter l'analyse des performances commerciales et la prise de décision.
+
+## Architecture du projet
+
+Le projet repose sur une architecture Medallion composée de trois couches :
+
+### 1. Bronze Layer – Données brutes
+- Importation des données provenant des fichiers CSV CRM et ERP.
+- Stockage des données brutes dans SQL Server.
+- Conservation de la structure initiale des sources.
+
+### 2. Silver Layer – Données nettoyées
+- Nettoyage et standardisation des données.
+- Gestion des valeurs manquantes et des doublons.
+- Transformation des données.
+- Validation et intégration des différentes sources.
+
+### 3. Gold Layer – Données analytiques
+- Création de vues SQL destinées à l'analyse.
+- Conception d'un modèle dimensionnel (Star Schema).
+- Création des tables de dimensions et de faits sous forme de vues analytiques.
+
+## Modélisation des données
+
+La couche Gold repose sur trois vues principales :
+
+| Vue | Description |
+|---|---|
+| dim_customers | Informations relatives aux clients |
+| dim_products | Informations relatives aux produits |
+| fact_sales | Informations relatives aux transactions commerciales |
+
+Cette modélisation facilite l'exploitation des données et les analyses multidimensionnelles.
+
+## Tableau de bord Power BI
+
+Un tableau de bord interactif a été développé avec Power BI afin de visualiser et d'analyser les performances commerciales.
+
+Principaux indicateurs et analyses :
+- Chiffre d'affaires total.
+- Nombre de commandes.
+- Quantités vendues.
+- Performances des ventes.
+- Produits les plus vendus.
+- Analyse des clients.
+- Évolution des ventes.
+
+### Aperçu du tableau de bord
+
+![Aperçu du Dashboard Power BI](images/dashboard.png)
+
+## Technologies utilisées
+
+- **Microsoft SQL Server :** stockage et gestion des données.
+- **SQL / T-SQL :** ingestion, nettoyage et transformation des données.
+- **SSMS :** développement et gestion des bases de données.
+- **Power BI :** création de tableaux de bord interactifs.
+- **DAX :** création de mesures et d'indicateurs analytiques.
+- **Git & GitHub :** gestion des versions et partage du projet.
+
+## Structure du projet
+
+```text
+sql-data-warehouse-project/
+│
+├── 01_datasets/
+│   ├── source_crm/
+│   └── source_erp/
+│
+├── 02_docs/
+│
+├── 03_scripts/
+│   ├── bronze/
+│   ├── silver/
+│   └── gold/
+│
+├── 04_tests/
+│
+├── images/
+│   └── dashboard.png
+│
+└── README.md
+```
+
+## Compétences développées
+
+- Data Engineering
+- Processus ETL
+- Nettoyage et intégration des données
+- Data Warehousing
+- Architecture Medallion
+- Modélisation dimensionnelle
+- Star Schema
+- SQL avancé
+- Business Intelligence
+- Visualisation des données
+
+## Résultat du projet
+
+Conception d'un Data Warehouse avec SQL Server intégrant des données CRM et ERP, mise en place d'une architecture Medallion, création d'un modèle dimensionnel en étoile et développement d'un tableau de bord Power BI interactif pour transformer les données commerciales en informations exploitables.
+
+---
+
+**Réalisé par :** Mouad Lakrim
+
+**Formation :** Bachelor Big Data et Intelligence Artificielle
