@@ -61,7 +61,8 @@ Principaux indicateurs et analyses :
 
 ### Aperçu du tableau de bord
 
-![Uploading image.png…]()
+<img width="1620" height="971" alt="Tableau de bord AdventureWorks en français (1)" src="https://github.com/user-attachments/assets/b0926be1-d161-40da-afa5-93de4cf26b0d" />
+
 
 
 
