@@ -61,7 +61,8 @@ Principaux indicateurs et analyses :
 
 ### Aperçu du tableau de bord
 
-![Aperçu du Dashboard Power BI](images/dashboard.png)
+![Uploading image.png…]()
+
 
 
 
