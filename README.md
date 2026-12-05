@@ -42,6 +42,8 @@ La couche Gold repose sur trois vues principales :
 Cette modélisation facilite l'exploitation des données et les analyses multidimensionnelles.
 
 <img width="1365" height="720" alt="image" src="https://github.com/user-attachments/assets/d86d7390-e5e3-4b20-8e15-fba1229a203b" />
+<img width="1365" height="690" alt="image" src="https://github.com/user-attachments/assets/dc23bf45-1f75-445d-9d30-adfbbbad1f7c" />
+
 
 
 ## Tableau de bord Power BI
@@ -60,7 +62,7 @@ Principaux indicateurs et analyses :
 ### Aperçu du tableau de bord
 
 ![Aperçu du Dashboard Power BI](images/dashboard.png)
-<img width="1365" height="690" alt="image" src="https://github.com/user-attachments/assets/279478a0-8cef-4efe-980c-f1335c3353f3" />
+
 
 
 ## Technologies utilisées
