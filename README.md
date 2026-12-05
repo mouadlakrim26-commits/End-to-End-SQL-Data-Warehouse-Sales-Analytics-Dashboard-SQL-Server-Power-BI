@@ -10,6 +10,9 @@ L'objectif est d'intégrer des données provenant de systèmes CRM et ERP, de le
 
 Le projet repose sur une architecture Medallion composée de trois couches :
 
+<img width="1544" height="912" alt="image" src="https://github.com/user-attachments/assets/dffe21c9-88fc-4f9f-8c7a-90140ca3c951" />
+
+
 ### 1. Bronze Layer – Données brutes
 - Importation des données provenant des fichiers CSV CRM et ERP.
 - Stockage des données brutes dans SQL Server.
